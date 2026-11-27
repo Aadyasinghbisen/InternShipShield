@@ -1,0 +1,41 @@
+id,title,company,field,branch,skills,location,mode,stipend,duration_months,fee,description
+1,Python Developer Intern,CodeNest Labs,Software Development,CSE;IT;AI-ML,python;git;sql,Bengaluru,Remote,10000,3,0,Build small automation scripts and REST APIs for internal tools.
+2,Web Development Intern,PixelCraft Studio,Web Development,CSE;IT,html;css;javascript,Pune,Onsite,8000,2,0,Create responsive landing pages for client websites.
+3,Data Analyst Intern,InsightPoint Analytics,Data Science,CSE;IT;AI-ML;ECE,python;excel;sql,Mumbai,Hybrid,12000,3,0,Clean sales data and build weekly dashboards.
+4,Machine Learning Intern,NeuroByte AI,Artificial Intelligence,CSE;AI-ML,python;machine learning;numpy,Hyderabad,Remote,15000,6,0,Train and evaluate simple classification models.
+5,Embedded Systems Intern,CircuitWave Tech,Electronics,ECE;EEE,c;arduino;microcontrollers,Chennai,Onsite,9000,3,0,Program microcontrollers for smart home devices.
+6,Mechanical Design Intern,GearWorks Engineering,Mechanical Design,Mechanical,autocad;solidworks,Pune,Onsite,7000,2,0,Prepare 2D drawings and 3D models of machine parts.
+7,Graphic Design Intern,BrightFrame Media,Design,Any,canva;photoshop;illustrator,Delhi,Remote,5000,2,0,Design social media posts and posters.
+8,Content Writing Intern,WordWise Content,Content Writing,Any,writing;english;research,Remote,Remote,4000,1,0,Write blog articles on technology topics.
+9,Digital Marketing Intern,GrowthLoop Digital,Marketing,Any,social media;seo;canva,Mumbai,Hybrid,6000,3,0,Plan and schedule Instagram and LinkedIn campaigns.
+10,Android App Intern,AppSprout Solutions,App Development,CSE;IT,java;kotlin;android,Bengaluru,Onsite,12000,4,0,Add features to a student-focused Android app.
+11,Work From Home Data Entry,QuickEarn Online,Data Entry,Any,typing;excel,Remote,Remote,25000,1,880,Pay a refundable registration fee of Rs 880 to get your offer letter today.
+12,Cyber Security Intern,SecureLayer Systems,Cyber Security,CSE;IT,networking;linux;python,Noida,Hybrid,10000,3,0,Assist in vulnerability scans and write security reports.
+13,UI/UX Design Intern,Flowbox Design,Design,Any,figma;ui design;research,Bengaluru,Remote,8000,3,0,Design app screens and run small user tests.
+14,Civil Site Intern,BuildRight Infra,Civil Engineering,Civil,autocad;surveying,Ahmedabad,Onsite,6000,2,0,Support site engineers with measurements and reports.
+15,IoT Developer Intern,SmartGrid Devices,Internet of Things,ECE;EEE;CSE,arduino;python;sensors,Pune,Hybrid,10000,3,0,Connect sensors to a cloud dashboard.
+16,Frontend Developer Intern,Lumen Web,Web Development,CSE;IT,javascript;react;css,Remote,Remote,11000,3,0,Build reusable React components for a dashboard.
+17,Online Survey Job,EasyCash Hub,Data Entry,Any,typing,Remote,Remote,30000,1,1500,Guaranteed earnings! Pay security deposit of Rs 1500 to start immediately.
+18,Business Analyst Intern,Clearview Consulting,Business Analysis,Any,excel;communication;powerpoint,Mumbai,Onsite,9000,2,0,Prepare market research and competitor reports.
+19,Electrical Maintenance Intern,PowerLine Industries,Electrical,EEE,electrical circuits;plc,Nagpur,Onsite,7000,2,0,Assist in maintenance of plant electrical systems.
+20,Java Backend Intern,StackBridge Software,Software Development,CSE;IT,java;sql;spring,Hyderabad,Hybrid,14000,6,0,Write APIs and database queries for an e-commerce backend.
+21,Video Editing Intern,ReelHouse Creators,Media,Any,video editing;premiere pro,Delhi,Remote,6000,2,0,Edit short videos for YouTube and Instagram.
+22,Robotics Intern,AutoMech Robotics,Robotics,Mechanical;ECE;EEE,arduino;c;cad,Chennai,Onsite,9000,3,0,Build and test small robot prototypes.
+23,Cloud Computing Intern,SkyStack Cloud,Cloud Computing,CSE;IT,linux;aws;python,Bengaluru,Remote,13000,3,0,Deploy sample apps on cloud servers.
+24,Social Media Intern,BuzzBeam Agency,Marketing,Any,social media;writing;canva,Jaipur,Remote,3000,1,0,Write captions and manage a brand page.
+25,Data Science Intern,Quantile Labs,Data Science,CSE;AI-ML;IT,python;pandas;statistics,Pune,Remote,12000,3,0,Analyse survey data and present findings.
+26,Instant Internship Certificate,CertiFast Academy,Training,Any,none,Remote,Remote,0,1,499,Pay Rs 499 and get an internship certificate without any work.
+27,Automobile Design Intern,DriveForm Auto,Mechanical Design,Mechanical,solidworks;catia,Chennai,Onsite,8000,3,0,Model vehicle components in CAD.
+28,Game Development Intern,PlayForge Games,Game Development,CSE;IT,c#;unity,Bengaluru,Hybrid,10000,3,0,Create levels and mechanics for a mobile game.
+29,Technical Support Intern,HelpDesk Pro,IT Support,Any,communication;networking,Gurugram,Onsite,7000,2,0,Resolve hardware and software issues for staff.
+30,AI Chatbot Intern,ConverseAI,Artificial Intelligence,CSE;AI-ML;IT,python;nlp,Remote,Remote,12000,3,0,Build and test a simple FAQ chatbot.
+31,Finance Intern,LedgerLine Advisors,Finance,Any,excel;accounting,Mumbai,Onsite,8000,2,0,Help prepare monthly financial reports.
+32,PCB Design Intern,BoardLab Electronics,Electronics,ECE;EEE,pcb design;eagle,Bengaluru,Onsite,9000,3,0,Design and test printed circuit boards.
+33,Environmental Research Intern,GreenEarth Foundation,Research,Civil;Any,research;writing;excel,Remote,Remote,4000,2,0,Collect and summarise data on urban air quality.
+34,Full Stack Intern,DevHive Technologies,Web Development,CSE;IT,javascript;python;sql,Noida,Hybrid,15000,6,0,Build features end to end for a booking platform.
+35,Product Management Intern,Roadmap Ventures,Product Management,Any,communication;research;excel,Bengaluru,Hybrid,10000,3,0,Write product requirements and track feature releases.
+36,Campus Ambassador,Unicampus Network,Marketing,Any,communication;social media,Remote,Remote,2000,1,0,Promote events in your college and earn certificates.
+37,Python Automation Intern,ScriptWorks,Software Development,CSE;IT;ECE,python;excel,Remote,Remote,7000,2,0,Automate Excel reports using Python scripts.
+38,Quality Control Intern,PrimeMfg Ltd,Manufacturing,Mechanical;Civil,quality control;excel,Ahmedabad,Onsite,6000,2,0,Inspect products and record quality data.
+39,HR Intern,PeopleFirst Consulting,Human Resources,Any,communication;excel,Delhi,Hybrid,5000,2,0,Screen resumes and schedule interviews.
+40,Smart Agriculture Intern,AgriSense Tech,Internet of Things,ECE;EEE;CSE,sensors;arduino;python,Hyderabad,Onsite,8000,3,0,Build soil moisture monitoring devices.
